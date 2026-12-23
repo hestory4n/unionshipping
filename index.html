@@ -143,7 +143,7 @@ nav a:hover{opacity:1;background:#ffffff1a}
 .facts dt{font-size:14px;color:var(--mute)}
 .facts dd{margin:6px 0 0;font-size:clamp(17px,1.6vw,20px);font-weight:700}
 
-.contact{background:var(--navy);color:#fff;padding-block:clamp(80px,11vw,150px)}
+.contact{background:linear-gradient(90deg,rgba(0,30,60,.92) 0%,rgba(6,16,32,.62) 48%,rgba(6,12,24,.30) 100%),url(media/ecogas_sunset.jpg) center 30%/cover no-repeat var(--navy);color:#fff;padding-block:clamp(80px,11vw,150px)}
 .contact h2{font-size:clamp(36px,5vw,64px)}
 .contact .lead{color:#c8d8e6;margin:20px 0 32px}
 .info{margin:0;display:grid;gap:0}
@@ -189,6 +189,7 @@ footer p{margin:0}
  .callbar{display:flex;position:fixed;z-index:15;left:16px;right:16px;bottom:max(14px,env(safe-area-inset-bottom));align-items:center;justify-content:center;gap:8px;min-height:54px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:760px){.contact{background:linear-gradient(180deg,rgba(6,14,28,.30) 0%,rgba(4,22,44,.78) 42%,rgba(0,30,60,.96) 72%),url(media/ecogas_sunset.jpg) 62% 0/auto 520px no-repeat var(--navy)}}
 </style>
 </head>
 <body>
