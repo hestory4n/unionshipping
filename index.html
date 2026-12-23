@@ -175,17 +175,12 @@ footer b{color:#fff}
       <div><dt>전화 · 팩스</dt><dd><a href="tel:0514420072">051-442-0072</a> · 팩스 051-442-0079</dd></div>
     </dl>
   </div>
-  <form id="f" action="https://formsubmit.co/unionspkr@gmail.com" method="POST" style="background:var(--bg)">
-    <input type="hidden" name="_subject" value="[홈페이지 문의] 유니온쉬핑">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://hestory4n.github.io/unionshipping/?sent=1#contact">
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-    <label>성함·회사명<input id="n" name="성함·회사명" required></label>
-    <label>연락처 (전화 또는 이메일)<input id="p" name="연락처" required></label>
-    <label>문의 내용<textarea id="t" name="문의내용" rows="4" required></textarea></label>
-    <button type="submit">문의 보내기</button>
-    <p id="msg" role="status">보내주신 내용은 담당자 메일로 바로 전달됩니다.</p>
-  </form>
+  <div class="cta" style="background:var(--sea);color:#fff;border-radius:18px;padding:28px;display:grid;gap:14px;align-content:start">
+    <h3 style="margin:0;font-size:22px">전화 또는 메일로 문의하세요</h3>
+    <p style="margin:0;color:#cfe3f2">운송·용선·협력 문의를 기다립니다.</p>
+    <a class="btn" href="tel:0514420072" style="justify-content:center">051-442-0072 전화하기</a>
+    <a class="btn o" href="mailto:unionspkr@gmail.com" style="justify-content:center;border:2px solid #ffffff88">unionspkr@gmail.com</a>
+  </div>
 </div></section>
 
 <footer class="band" style="padding-block:28px"><div class="in">
@@ -207,7 +202,6 @@ const cos=[
 document.getElementById('cos').innerHTML=cos.map(c=>`<article class="co"><div class="ic">${c.i}</div><h3>${c.n}</h3><div class="tag">${c.t}</div><p>${c.d||'<span class="blank">한두 줄 설명</span>'}</p></article>`).join('');
 const facts=[['회사명','유니온쉬핑(주)'],['대표이사','강대환'],['설립','2006년 8월 10일'],['사업자등록번호','602-81-39902'],['본사','부산광역시 중구 중앙대로 80, 1514호 (중앙동4가, 노블리안Ⅱ)'],['주요 사업','LPG 및 석유제품 해상운송']];
 document.getElementById('facts').innerHTML=facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
-if(/[?&]sent=1/.test(location.search)){const m=document.getElementById('msg');m.textContent='문의가 접수되었습니다. 빠르게 연락드리겠습니다.';m.style.color='var(--red)';m.style.fontWeight='700';}
 const mb=document.getElementById('mb'),nv=document.getElementById('nav');mb.addEventListener('click',()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)});nv.addEventListener('click',e=>{if(e.target.tagName==='A'){nv.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
 }
 </script>
