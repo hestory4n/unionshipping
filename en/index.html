@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UNION SHIPPING Co., Ltd.</title>
+<meta name="description" content="Union Shipping is a marine transportation company specializing in LPG and petroleum products, carrying LPG for SK Gas between Ulsan and Jeju since 2006.">
+<meta property="og:title" content="UNION SHIPPING | Bring Energy to Life.">
+<meta property="og:description" content="LPG and petroleum products shipping · Busan, Korea">
+<meta property="og:image" content="https://hestory4n.github.io/unionshipping/media/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-20 -10 273 280'><g fill='%230f2d4f'><path d='M116 0L210 98L116 45L21 98Z'/><path d='M0 132L110 66V260Z'/><path d='M122 66L233 132L122 260Z'/></g></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:#0f2d4f;--deep:#0a2140;--sky:#9fd6f5;--red:#e8452c;--bg:light-dark(#ffffff,#081a2b);--ink:light-dark(#0d1b2a,#e9f1f8);--soft:light-dark(#eef6fb,#0e2740);--line:light-dark(#d4e3ee,#1c3a57);--mute:light-dark(#4a5d70,#a9bccd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.draft{background:var(--red);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding-inline:max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;text-decoration:none;letter-spacing:-.5px}
+.logo span{color:var(--red)}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;white-space:nowrap;color:#d8e8f4}
+nav a:hover,nav a:focus-visible{background:#ffffff1a;color:#fff;outline:none}
+.hero{position:relative;color:#fff;overflow:hidden;min-height:min(78vh,720px);display:grid;align-items:end;background:#0a2140}
+.bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0a214033 0%,#0a214022 40%,#0a2140e6 100%)}
+.hero .band{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(34px,5.4vw,58px);line-height:1.12;margin:0 0 18px;font-weight:900;letter-spacing:-1px;text-shadow:0 2px 18px #0006}
+.hero .ko{font-size:clamp(19px,2.2vw,24px);font-weight:700;color:#fff;margin:-6px 0 14px}
+.hero p{font-size:17px;color:#e3eef7;max-width:34em;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:700;background:var(--red);color:#fff}
+.btn.o{background:#0a214055;border:2px solid #ffffff88}
+.btn:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.photo{display:block;width:100%;height:clamp(220px,38vw,460px);object-fit:cover}
+.vid{width:100%;max-width:340px;aspect-ratio:9/16;object-fit:cover;border-radius:18px;display:block;background:#0a2140}
+.fleet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:700px){.fleet{grid-template-columns:minmax(0,1fr)}.vid{max-width:100%;aspect-ratio:4/5}}
+@media(prefers-reduced-motion:reduce){.bgv{display:none}.hero{background:#0a2140 url(../media/hero.jpg) center/cover}}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;margin:0 0 10px;letter-spacing:-.5px}
+.lead{color:var(--mute);margin:0 0 36px;max-width:42em}
+.cos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.co{background:var(--soft);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.co .ic{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;background:var(--sea);color:#fff}
+.co h3{margin:6px 0 0;font-size:22px}
+.co .tag{font-size:14px;font-weight:700;color:var(--red)}
+.co p{margin:0;color:var(--mute)}
+.blank{display:inline-block;border:1.5px dashed var(--line);border-radius:6px;padding:1px 10px;color:var(--mute);font-size:14px}
+.about{background:var(--sea);color:#fff}
+.about .lead{color:#cfe3f2}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1px;background:#ffffff22;border-radius:16px;overflow:hidden}
+.facts div{background:var(--sea);padding:22px 24px}
+.facts dt{font-size:14px;color:var(--sky)}
+.facts dd{margin:6px 0 0;font-size:18px;font-weight:700}
+.about .blank{border-color:#ffffff55;color:#cfe3f2}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--red);margin-left:8px}
+.tl li{position:relative;padding:0 0 26px 28px}
+.tl li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+.tl b{display:block;font-size:20px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:40px}
+form{display:grid;gap:14px;background:var(--soft);padding:28px;border-radius:18px}
+label{font-size:14px;font-weight:700;display:grid;gap:6px}
+input,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+input:focus-visible,textarea:focus-visible{outline:3px solid var(--sky);border-color:var(--sea)}
+button{font:inherit;font-weight:700;min-height:48px;border:0;border-radius:999px;background:var(--red);color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+#msg{font-size:14px;color:var(--mute);min-height:1.4em;margin:0}
+.info{display:grid;gap:18px;align-content:start}
+.info div{border-bottom:1px solid var(--line);padding-bottom:14px}
+.specs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}.specs dd{font-size:17px;font-weight:700}
+.info dt{font-size:14px;color:var(--mute)}.info dd{margin:4px 0 0;font-size:18px}
+footer{background:var(--deep);color:#a9bccd;font-size:14px}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#fff}
+.lang{margin-left:12px;min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border:1.5px solid #ffffff55;border-radius:999px;color:#fff;text-decoration:none;font-size:14px;font-weight:700;white-space:nowrap}
+.lang:focus-visible{outline:3px solid var(--sky)}
+@media(max-width:700px){.lang{margin-left:auto}.mb{margin-left:8px}}
+.mb{display:none;margin-left:auto;background:transparent;color:#fff;min-height:44px;width:44px;border-radius:10px;padding:0;place-items:center}
+.callbar{display:none}
+@media(max-width:700px){
+ header .in{flex-wrap:nowrap;min-height:56px;position:relative}
+ .logo{font-size:19px}.logo small{display:none}
+ .mb{display:grid}
+ nav{display:none;position:absolute;top:100%;left:calc(-1*max(5vw,16px));right:calc(-1*max(5vw,16px));flex-direction:column;background:var(--deep);padding:6px max(5vw,16px) 14px;box-shadow:0 12px 24px #0004}
+ nav.open{display:flex}
+ nav a{font-size:17px;padding:14px 8px;border-bottom:1px solid #ffffff14}
+ .hero{min-height:min(82svh,760px)}
+ .band{padding-block:40px}
+ .lead{margin-bottom:22px}
+ .cos{gap:12px}
+ .co{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;row-gap:4px;padding:18px}
+ .co .ic{width:48px;height:48px;grid-row:span 3}
+ .co h3{margin:0;font-size:19px}
+ .two{gap:20px}
+ #fleet .co{display:flex}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .facts div{padding:16px}
+ .facts div:nth-child(5),.facts div:nth-child(6){grid-column:1/-1}
+ .facts dd{font-size:16px}
+ .photo{height:240px}
+ .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:6;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:999px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 8px 22px #0005}
+ footer{padding-bottom:92px!important}
+}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="logo" href="#top"><svg width="26" height="29" viewBox="0 0 233 260" fill="#fff" aria-hidden="true"><path d="M116 0L210 98L116 45L21 98Z"/><path d="M0 132L110 66V260Z"/><path d="M122 66L233 132L122 260Z"/></svg>UNION SHIPPING</a>
+  <a class="lang" href="../" lang="ko" hreflang="ko">한국어</a>
+  <button class="mb" id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="scroll" id="nav" aria-label="Main menu">
+    <a href="#companies">Business</a><a href="#fleet">Fleet</a><a href="#about">Company</a><a href="#history">History</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<section class="hero" id="top">
+  <video class="bgv" autoplay muted loop playsinline poster="../media/hero.jpg" aria-hidden="true"><source src="../media/hero.mp4" type="video/mp4"></video>
+  <div class="band"><div class="in">
+    <h1>Bring Energy to Life.</h1>
+    <p class="ko">Delivering energy to your life</p>
+    <p>Union Shipping is a marine transportation company specializing in LPG and petroleum products. Since 2006, we have carried LPG for SK Gas between Ulsan and Jeju.</p>
+    <div class="btns"><a class="btn" href="#companies">Our business</a><a class="btn o" href="#contact">Contact us</a></div>
+  </div></div>
+</section>
+
+<section class="band" id="companies"><div class="in">
+  <h2>Business</h2>
+  <p class="lead">Safe marine transportation of LPG and petroleum products.</p>
+  <div class="cos" id="cos"></div>
+</div></section>
+
+<section class="band" id="fleet" style="background:var(--soft)"><div class="in two">
+  <div>
+    <h2>Fleet</h2>
+    <p class="lead">Vessel currently in operation.</p>
+  </div>
+  <div class="fleet">
+  <video class="vid" autoplay muted loop playsinline poster="../media/ship.jpg" aria-label="LPG carrier under way"><source src="../media/ship.mp4" type="video/mp4"></video>
+  <article class="co" style="background:var(--bg)">
+    <div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 15h18l-2 4H5z"/><path d="M6 15V9h8l3 6"/><path d="M9 9V5h3v4"/></svg></div>
+    <h3>ECO GAS</h3>
+    <div class="tag">LPG Carrier</div>
+    <dl class="info specs"><div><dt>Type</dt><dd>LPG Carrier</dd></div><div><dt>Built</dt><dd>2006</dd></div><div><dt>Gross tonnage</dt><dd>approx. 999 GT</dd></div><div><dt>Acquired</dt><dd>April 2024</dd></div><div><dt>Cargo</dt><dd>LPG (propane, butane)</dd></div><div><dt>Route</dt><dd>Ulsan ↔ Jeju</dd></div><div><dt>Main charterer</dt><dd>SK Gas</dd></div></dl>
+  </article>
+  </div>
+</div></section>
+
+<img class="photo" src="../media/aerial.jpg" alt="Aerial view of a gas carrier at sea" loading="lazy">
+<section class="band about" id="about"><div class="in">
+  <h2>Company</h2>
+  <p class="lead">Safe operation, stable energy supply. Union Shipping connects energy across Korea.</p>
+  <dl class="facts" id="facts"></dl>
+</div></section>
+
+<section class="band" id="history"><div class="in">
+  <h2>History</h2>
+  <p class="lead">Our journey since 2006.</p>
+  <ol class="tl">
+    <li><b>2006</b>Union Shipping founded (August 10, Busan) · Began LPG transportation for SK Gas, Ulsan–Jeju</li>
+    <li><b>2024</b>Acquired ECO GAS (April)</li>
+  </ol>
+</div></section>
+
+<section class="band" id="contact" style="background:var(--soft)"><div class="in two">
+  <div>
+    <h2>Contact</h2>
+    <p class="lead">For transportation, chartering and partnership inquiries.</p>
+    <dl class="info">
+      <div><dt>Address</dt><dd>#1514, 80, Jungang-daero, Jung-gu, Busan, Republic of Korea</dd></div>
+      <div><dt>Email</dt><dd>unionspkr@gmail.com</dd></div>
+      <div><dt>Tel · Fax</dt><dd><a href="tel:+82514420072">+82-51-442-0072</a> · Fax +82-51-442-0079</dd></div>
+    </dl>
+  </div>
+  <div class="cta" style="background:var(--sea);color:#fff;border-radius:18px;padding:28px;display:grid;gap:14px;align-content:start">
+    <h3 style="margin:0;font-size:22px">Call or email us</h3>
+    <p style="margin:0;color:#cfe3f2">We look forward to hearing from you.</p>
+    <a class="btn" href="tel:+82514420072" style="justify-content:center">Call +82-51-442-0072</a>
+    <a class="btn o" href="mailto:unionspkr@gmail.com" style="justify-content:center;border:2px solid #ffffff88">unionspkr@gmail.com</a>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="in">
+  <span><b>UNION SHIPPING Co., Ltd.</b></span>
+  <span>CEO KANG Dae-hwan · Business Reg. No. 602-81-39902 · #1514, 80, Jungang-daero, Jung-gu, Busan · TEL +82-51-442-0072 · FAX +82-51-442-0079</span>
+</div></footer>
+<a class="callbar" href="tel:+82514420072"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call +82-51-442-0072</a>
+
+<script>
+{
+const ship='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 15h18l-2 4H5z"/><path d="M6 15V9h8l3 6"/><path d="M9 9V5h3v4"/></svg>';
+const box='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3"/></svg>';
+const grid='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg>';
+const cos=[
+ {n:'LPG Shipping',t:'Ulsan ↔ Jeju',i:ship,d:'Carrying LPG for SK Gas between Ulsan and Jeju since 2006.'},
+ {n:'Petroleum Products Shipping',t:'Transport · Brokerage',i:box,d:'Marine transportation of petroleum products and shipping brokerage.'},
+ {n:'Ship Chartering',t:'Charter',i:grid,d:'Chartering our vessels for the period you need.'}
+];
+document.getElementById('cos').innerHTML=cos.map(c=>`<article class="co"><div class="ic">${c.i}</div><h3>${c.n}</h3><div class="tag">${c.t}</div><p>${c.d||'<span class="blank">한두 줄 설명</span>'}</p></article>`).join('');
+const facts=[['Company','UNION SHIPPING Co., Ltd.'],['CEO','KANG Dae-hwan'],['Founded','August 10, 2006'],['Business Reg. No.','602-81-39902'],['Head office','#1514, 80, Jungang-daero, Jung-gu, Busan, Korea'],['Business','LPG and petroleum products shipping']];
+document.getElementById('facts').innerHTML=facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+const mb=document.getElementById('mb'),nv=document.getElementById('nav');mb.addEventListener('click',()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)});nv.addEventListener('click',e=>{if(e.target.tagName==='A'){nv.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+}
+</script>
+</body>
+</html>
